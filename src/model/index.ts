@@ -433,6 +433,7 @@ export type Spaces = {
   name: string
   price: number
   priceType?: string
+  consumerPrice?: number | null
   area: string
   capacity: number
   imageId: number | null
@@ -449,6 +450,7 @@ export type Additions = {
   name: string
   price: number
   priceType?: string
+  consumerPrice?: number | null
 
   contractAdditions?: Relation<ContractAdditions[]>
   isActive?: boolean
@@ -507,6 +509,7 @@ export type ContractSpaces = {
   name: string
   price: number
   priceType?: string
+  consumerPrice?: number | null
 
   space?: Relation<Spaces>
   contract?: Relation<Contracts>
@@ -519,6 +522,7 @@ export type ContractAdditions = {
   name: string
   price: number
   priceType?: string
+  consumerPrice?: number | null
 
   addition?: Relation<Additions>
   contract?: Relation<Contracts>
